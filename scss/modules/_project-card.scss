@@ -37,32 +37,53 @@
 
 @media (max-width: 900px) {
   .project-gallery {
-    columns: 3;
+    columns: 2;
+    column-gap: 24px;
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .project-card {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 0 24px;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+  }
+
+  .project-card__image {
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
   }
 }
 
 @media (max-width: 600px) {
   .project-gallery {
     columns: 2;
+    column-gap: 16px;
+  }
+
+  .project-card {
+    margin: 0 0 16px;
   }
 }
 
 @media (max-width: 380px) {
-  .project-gallery {
+  .project-gallery,
+  .project-gallery.project-gallery {
+    display: block;
     columns: 1;
+    -webkit-columns: 1;
+    column-gap: 0;
+  }
+
+  .project-card {
+    display: block;
+    width: 100%;
+    margin: 0 0 24px;
+    break-inside: avoid;
   }
 }
-
-
-/*
-
-effet de flou quand survol sur une image
-
-.project-gallery:hover .project-card__image {
-  filter: blur(3px);
-}
-
-.project-card:hover .project-card__image {
-  filter: blur(0);
-}
-  */

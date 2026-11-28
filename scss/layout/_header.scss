@@ -22,3 +22,14 @@
 .site-header__navigation { display: flex; align-items: center; gap: clamp(1rem, 4vw, 4rem); }
 .site-header__link { transition: text-shadow 180ms ease; }
 .site-header__link:hover { text-shadow: 0 0 5px var(--color-text); }
+
+
+@media (max-width: 768px) {
+  .site-header__logo {
+  font-family: var(--font-display);
+  font-weight: 300;
+  white-space: nowrap;
+  margin-bottom: 1rem;
+}
+
+}
